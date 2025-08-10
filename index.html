@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Nityansh Maheshwari - Tech Consultant, Full Stack Developer, Data Engineer & Data Scientist"
+    />
+    <title>Nityansh Maheshwari - Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background: #121212;
+        color: #e0e0e0;
+      }
+      a {
+        color: #1abc9c;
+        text-decoration: none;
+      }
+      a:hover {
+        color: #16a085;
+      }
+      header {
+        background: linear-gradient(135deg, #1e1e1e, #2c3e50);
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 2.5em;
+      }
+      nav {
+        display: flex;
+        justify-content: center;
+        background: #1abc9c;
+        flex-wrap: wrap;
+      }
+      nav a {
+        color: white;
+        padding: 12px 18px;
+        font-weight: bold;
+      }
+      nav a:hover {
+        background: #16a085;
+      }
+      section {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+        background: #1e1e1e;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+      }
+      .contacts,
+      .social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+      }
+      .card {
+        background: #2a2a2a;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        flex: 1 1 250px;
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
+        cursor: pointer;
+        transition: transform 0.2s;
+        color: #e0e0e0;
+      }
+      .card:hover {
+        transform: scale(1.05);
+      }
+      .card h3 {
+        margin-bottom: 10px;
+      }
+      .card i {
+        font-size: 2em;
+        margin-bottom: 10px;
+        color: #1abc9c;
+      }
+      iframe {
+        max-width: 100%;
+        border-radius: 8px;
+      }
+      @media (max-width: 600px) {
+        header h1 {
+          font-size: 1.8em;
+        }
+        nav {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1><i class="fas fa-laptop-code"></i> Nityansh Maheshwari</h1>
+      <p>
+        Tech Consultant | Full Stack Developer | Data Engineer | Data Scientist
+      </p>
+    </header>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#resume">Resume</a>
+      <a href="#social">Social</a>
+    </nav>
+
+    <section id="about">
+      <h2><i class="fas fa-user-tie"></i> About Me</h2>
+      <p>
+        With years of experience turning coffee into code, I specialize in
+        creating scalable and high-performance tech solutions using React.js,
+        Python, and modern data engineering techniques. Whether it's building an
+        API, architecting a data pipeline, or crunching numbers with machine
+        learning, I bring ideas to life—without breaking production (well, most
+        of the time!).
+      </p>
+      <p>
+        Clients know me as the guy who can talk to both developers and business
+        folks without causing a meeting meltdown.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2><i class="fas fa-address-card"></i> Contact</h2>
+      <div class="contacts">
+        <a
+          href="https://www.linkedin.com/in/nityansh/"
+          target="_blank"
+          class="card"
+        >
+          <i class="fab fa-linkedin"></i>
+          <h3>LinkedIn</h3>
+          <p>linkedin.com/in/nityansh</p>
+        </a>
+        <a href="tel:+919871541968" class="card">
+          <i class="fas fa-phone"></i>
+          <h3>Phone</h3>
+          <p>+91 9871541968</p>
+        </a>
+        <a
+          href="mailto:nityansh.maheshwari@gmail.com?subject=Hi%20Nityansh%2C%20Let's%20chat!!"
+          class="card"
+        >
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>nityansh.maheshwari@gmail.com</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="resume">
+      <h2><i class="fas fa-file-alt"></i> Resume</h2>
+      <p>
+        View my professional resume:
+        <a
+          href="https://drive.google.com/file/d/11iYp1RIgVEYNMNllh5hv4Tjb1l2pA1A6/view?usp=drivesdk"
+          target="_blank"
+          >Click here</a
+        >
+      </p>
+    </section>
+
+    <section id="social">
+      <h2><i class="fas fa-magic"></i> Social & Hobbies</h2>
+      <p>
+        When I’m not building software, I’m either strumming a guitar,
+        performing magic tricks, or trying to make my friends believe I can code
+        without Stack Overflow (spoiler: I can’t).
+      </p>
+      <div class="social">
+        <div class="card">
+          <i class="fab fa-instagram"></i>
+          <h3>Instagram</h3>
+          <p>
+            <a href="https://instagram.com/gogtotmagic" target="_blank"
+              >@gogtotmagic</a
+            >
+          </p>
+          <iframe
+            width="350"
+            height="400"
+            src="https://www.instagram.com/reel/Cwc9GKiM2ag/embed"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="card">
+          <i class="fab fa-youtube"></i>
+          <h3>Musician & Magician</h3>
+          <p>Check out one of my videos below:</p>
+          <iframe
+            width="350"
+            height="200"
+            src="https://www.youtube.com/embed/AIzbNktZqz0"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      style="
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+        background: #000;
+        color: white;
+      "
+    >
+      &copy; 2025 Nityansh Maheshwari — Making tech work (and occasionally
+      disappear)!
+    </footer>
+  </body>
+</html>
